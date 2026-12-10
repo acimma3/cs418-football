@@ -7,6 +7,8 @@ cs 418 football group
 - Kevin Cox
 - Nishant
 
+# [Summary of this project](PUBLIC-REPORT.md)
+
 # Research Questions (Revised):
 - Q1: How do rushing and passing success rates individually correlate with NFL team win percentages?
 - Q2: How do yards to go and field position affect the average EPA of punting versus going for it on fourth down?
