@@ -4,7 +4,7 @@ We examined whether passing or rushing success was more closely associated with 
 
 ![Passing vs Rushing](figures/report-figure-one.png)
 
-The figure above shows that passing success was more important than rushing success in overall game win percentage. This held even when considering only first half plays, since teams play differently later in the game depending on whether they are currently winning or losing. If passing success rate increased by 10 percentage points, then the predicted win percentage would increase by 27.9 points as opposed to rushing's 3.3. The horizontal lines indicate the uncertainty of each estimate, with lines that cross zero showing inability to confidently distinguish the relationship from no relationship. Therefore, passing success was both more indicative of winning and also a more confident predictor. 
+The figure above shows that passing success was more important than rushing success in overall game win percentage. This held even when considering only first half plays, since teams play differently later in the game depending on whether they are currently winning or losing. If passing success rate increased by 10 percentage points, then the predicted win percentage would increase by 27.9%, as opposed to a 3.3% increase for rushing success rate. The horizontal lines indicate the uncertainty of each estimate, with lines that cross zero showing inability to confidently distinguish the relationship from no relationship. Therefore, passing success was both more indicative of winning and also a much more confident predictor. 
 
 ![Fourth Down Trends](figures/report-figure-two.png)
 
@@ -12,4 +12,4 @@ NFL teams became increasingly aggressive on fourth down, nearly doubling how oft
 
 ![Bears vs Packers Prediction](figures/report-figure-three.png)
 
-Finally, we applied our findings to help us predict the outcome of the Bears vs Packers game to be held on Christmas Day 2026. Using historical NFL results and each team's offensive and defensive success rates, our model estimated a 71.3% chance of a Bears win. Chicago outperformed Green Bay in all four measures of passing and rushing success on both offense and defense. Although the stats favor the Bears, this does not account for other outside factors such as player injuries or weather conditions, so we will have to wait and see!
+Finally, we applied our findings to help us predict the outcome of the Bears vs Packers game to be held on Christmas Day 2026. Using historical NFL results and each team's offensive and defensive success rates, our model estimated a 70.8% chance of a Bears win. Chicago outperformed Green Bay in all four measures of passing and rushing success on both offense and defense. Although the stats favor the Bears, this does not account for other outside factors such as player injuries or weather conditions, so we will have to wait and see!
